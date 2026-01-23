@@ -117,7 +117,7 @@ challenge-telecom-x/
 ### Opción 1: Google Colab (Recomendado - No requiere instalación)
 
 1. Haz clic en el siguiente enlace:  
-   🔗 [📊 Abrir Notebook en Google Colab](https://colab.research.google.com/github/EddersonPR/challenge-telecom-x/blob/main/TelecomX_LATAM.ipynb)
+   🔗 [Abrir Notebook en Google Colab](https://colab.research.google.com/github/EddersonPR/challenge-telecom-x/blob/main/TelecomX_LATAM.ipynb)
 
 2. El notebook se abrirá directamente en tu navegador
 
@@ -132,7 +132,7 @@ challenge-telecom-x/
 
 ---
 
-### 💻 Opción 2: Ejecución Local
+### Opción 2: Ejecución Local
 
 #### Requisitos previos
 - Python 3.8 o superior
@@ -175,7 +175,7 @@ jupyter notebook TelecomX_LATAM.ipynb
 
 ---
 
-### 📦 Dependencias principales
+### Dependencias principales
 
 ```txt
 pandas==2.0.3
@@ -197,7 +197,7 @@ pip install pandas numpy matplotlib seaborn jupyter requests chardet scipy
 
 ---
 
-### 🔧 Solución de problemas comunes
+### Solución de problemas comunes
 
 **Problema:** `ModuleNotFoundError: No module named 'pandas'`  
 **Solución:** Ejecuta `pip install pandas numpy matplotlib seaborn`
@@ -213,25 +213,25 @@ pip install pandas numpy matplotlib seaborn jupyter requests chardet scipy
 
 ---
 
-## 🚀 Tecnologías utilizadas
+## Tecnologías utilizadas
 
-- 🐍 **Python 3.8+** – Lenguaje principal de análisis
-- 📊 **Pandas** – Manipulación y análisis de datos estructurados
-- 📈 **Matplotlib / Seaborn** – Visualización de datos y gráficos estadísticos
-- 🔢 **NumPy** – Operaciones numéricas y estadísticas
-- 📓 **Jupyter Notebook** – Desarrollo interactivo del análisis
-- ☁️ **Google Colab** – Ejecución en la nube sin instalación local
-- 💻 **Visual Studio Code** – Desarrollo y edición de código
-- 🌐 **Git / GitHub** – Control de versiones y colaboración
-- 📡 **Requests** – Obtención de datos desde APIs
-- 🔍 **Chardet** – Detección de codificación de archivos
-- 📊 **Scipy** – Análisis estadístico avanzado (correlación point-biserial)
+-  **Python 3.8+** – Lenguaje principal de análisis
+-  **Pandas** – Manipulación y análisis de datos estructurados
+-  **Matplotlib / Seaborn** – Visualización de datos y gráficos estadísticos
+-  **NumPy** – Operaciones numéricas y estadísticas
+-  **Jupyter Notebook** – Desarrollo interactivo del análisis
+-  **Google Colab** – Ejecución en la nube sin instalación local
+-  **Visual Studio Code** – Desarrollo y edición de código
+-  **Git / GitHub** – Control de versiones y colaboración
+-  **Requests** – Obtención de datos desde APIs
+-  **Chardet** – Detección de codificación de archivos
+-  **Scipy** – Análisis estadístico avanzado (correlación point-biserial)
 
 ---
 
-## 💡 Recomendaciones estratégicas
+## Recomendaciones estratégicas
 
-### 🚀 Acciones de corto plazo (operativas)
+### Acciones de corto plazo (operativas)
 
 1. **Programa de onboarding intensivo** en los primeros 90 días
    - Llamadas proactivas de bienvenida
@@ -255,14 +255,14 @@ pip install pandas numpy matplotlib seaborn jupyter requests chardet scipy
 
 ---
 
-### 🎯 Acciones de retención (mediano plazo)
+###  Acciones de retención (mediano plazo)
 
 **Sistema de alertas tempranas para clientes con:**
-- ⏱️ Antigüedad < 6 meses
-- 💰 Cargo mensual > $70
-- 🚫 Sin soporte técnico contratado
-- 📝 Contrato próximo a vencer
-- 📞 Historial de quejas o reclamos
+- Antigüedad < 6 meses
+- Cargo mensual > $70
+- Sin soporte técnico contratado
+- Contrato próximo a vencer
+- Historial de quejas o reclamos
 
 **Programa de retención personalizado:**
 - Ofertas exclusivas 30 días antes del vencimiento contractual
@@ -271,89 +271,3 @@ pip install pandas numpy matplotlib seaborn jupyter requests chardet scipy
 
 ---
 
-### 🤖 Data Science - Variables clave para modelo predictivo
-
-**Variables de mayor peso para el modelo de ML:**
-
-1. **Antigüedad del cliente** (tenure) - Correlación: -0.35
-2. **Tipo de contrato** (Contract) - Deserción: 42.7% mensual vs 11% anual
-3. **Servicio de internet** (InternetService) - Deserción fibra: 41.9%
-4. **Cargo mensual** (MonthlyCharges) - Mayor en desertores
-5. **Soporte técnico** (TechSupport) - Sin soporte: 2.7x más deserción
-6. **Adulto mayor** (SeniorCitizen) - Deserción: 41.7%
-7. **Método de pago** (PaymentMethod) - Cheque: 45.3% deserción
-
-**Próximos pasos sugeridos:**
-- Implementar modelos de clasificación (Random Forest, XGBoost, Regresión Logística)
-- Validar con métricas: Accuracy, Precision, Recall, F1-Score, AUC-ROC
-- Desarrollar sistema de scoring de riesgo de deserción (0-100)
-- Integrar predicciones con CRM para acciones automatizadas
-
----
-
-## 🔮 Próximos pasos
-
-- [ ] Desarrollar modelo predictivo de Machine Learning
-- [ ] Implementar dashboard interactivo con Power BI
-- [ ] Análisis de cohortes por mes de ingreso
-- [ ] Estudio de CLV (Customer Lifetime Value)
-- [ ] A/B Testing de estrategias de retención
-
----
-
-## 📜 Licencia
-
-Este proyecto se comparte bajo la licencia **MIT**.  
-Puedes usarlo, modificarlo y distribuirlo libremente citando la fuente.
-
-```
-MIT License
-
-Copyright (c) 2025 Edderson Pomacanchari Ramos
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
----
-
-## ✨ Autor
-
-**Edderson Pomacanchari Ramos**  
-Data Analyst | Python Developer | Business Intelligence
-
-📧 **Contacto:**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eddersonpr/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EddersonPR)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edderson.pr@gmail.com)
-
----
-
-## 🙏 Agradecimientos
-
-Este proyecto fue desarrollado como parte del **Challenge de Análisis de Datos - Telecom X Latam**, con el objetivo de aplicar técnicas de:
-- 👨‍💻 **ETL** (Extracción, Transformación y Carga de datos)
-- 📊 **Análisis Exploratorio de Datos (EDA)**
-- 📈 **Storytelling con datos**
-- 💡 **Generación de insights de negocio**
-- 🎯 **Resolución de problemas reales empresariales**
-
-Agradecimientos especiales a:
-- La comunidad de Data Science por sus recursos y herramientas open source
-- Telecom X Latam (caso de estudio) por proporcionar el contexto del desafío
-- Alura Latam y Oracle Next Education por la formación en análisis de datos
